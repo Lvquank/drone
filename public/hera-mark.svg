@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>HERA Flight Lab</title>
+  <rect x=".5" y=".5" width="31" height="31" rx="6.5" fill="#d8ecfa" stroke="#c5d2e0"/>
+  <path fill="#0284c7" d="M11 15l10-3.5v4L11 19z"/>
+  <path fill="#0369a1" d="M6 6h9l-2 4h-1v12h3l-2 4H4l2-4h1V10H4z M19 6h9l-2 4h-1v12h3l-2 4h-9l2-4h1V10h-3z"/>
+</svg>

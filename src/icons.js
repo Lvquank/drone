@@ -1,0 +1,35 @@
+const shapes = {
+  help: '<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 3 3v1m0 3h.01"/>',
+  settings: '<path d="M4 7h7m4 0h5M4 12h3m4 0h9M4 17h11m4 0h1"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/>',
+  camera: '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/>',
+  reset: '<path d="M3 12a9 9 0 1 0 3-7L3 8m0-5v5h5"/>',
+  chevron: '<path d="m9 6 6 6-6 6"/>',
+  play: '<path d="m9 5 11 7-11 7z" fill="currentColor" stroke="none"/>',
+  pause: '<path d="M9 5v14m6-14v14" stroke-width="2.8"/>',
+  wind: '<path d="M3 8h12a2.5 2.5 0 1 0-2.5-2.5M3 12h15a2.5 2.5 0 1 1-2.5 2.5M3 16h7a2.5 2.5 0 1 1-2.5 2.5"/>',
+  gamepad: '<path d="M7 8h10c2.5 0 3.3 3 4 6.5.5 2.7-1 3.7-2.7 3l-3.4-2.2H9.1l-3.4 2.2c-1.7.7-3.2-.3-2.7-3C3.7 11 4.5 8 7 8Z"/><path d="M7 10.7v3.6m-1.8-1.8h3.6m6.8-.4h.01m2.5 1.3h.01"/>',
+  map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"/>',
+  altitude: '<path d="M12 4v16m-4-12 4-4 4 4M7 20h10"/>',
+  speed: '<path d="M4 17a8 8 0 1 1 16 0M12 14l4-4M7 17h10"/><circle cx="12" cy="14" r="1"/>',
+  compass: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/>',
+  timer: '<circle cx="12" cy="13" r="8"/><path d="M12 13V9m-2-7h4m4 5 2-2"/>',
+  keyboard: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M10 13h.01M14 13h.01M18 13h.01M8 16h8"/>',
+  target: '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>',
+  close: '<path d="m6 6 12 12m0-12L6 18"/>',
+  box: '<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/>',
+  layers: '<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  alert: '<path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/><path d="M12 9v4m0 4h.01"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+  sunset: '<path d="M12 10V2m-7.07 8.93 1.41 1.41M2 18h20M17.66 12.34l1.41-1.41M16 18a4 4 0 0 0-8 0m-4 4h16"/>',
+  moon: '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>',
+  volume: '<path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07m2.83-9.9a9 9 0 0 1 0 12.73"/>',
+  muted: '<path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="m22 9-6 6m0-6 6 6"/>',
+  award: '<circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>',
+  trail: '<circle cx="4.5" cy="18" r="1.75"/><path d="M6.2 17.5C10 16.5 9.5 11 13.5 11s3.5-4.5 6.5-5.5"/>',
+  guide: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/>',
+};
+
+export function icon(name) {
+  return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${shapes[name]}</svg>`;
+}
